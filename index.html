@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منظّم موبايل — تحميل تطبيق الإدارة والمدرسين والمساعدين (APK)</title>
+  <meta name="description" content="حمّل تطبيق منظّم موبايل الرسمي لإدارة السناتر التعليمية والمدرسين والمساعدين. تسجيل حضور بالـ QR، تحصيل مالي، وعمل كامل بدون إنترنت مع مزامنة فورية." />
+  <meta name="theme-color" content="#1e3a6e" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="منظّم موبايل — تطبيق الإدارة والمدرسين والمساعدين" />
+  <meta property="og:description" content="أدِر سنترك، سجّل الحضور بمسح الـ QR، وتابع المدفوعات والمجموعات حتى بدون إنترنت. حمّل الإصدار v1.0.0 للأندرويد الآن." />
+  <meta property="og:image" content="assets/logo.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/logo.png" />
+
+  <!-- Custom Fonts Preload -->
+  <link rel="preload" href="assets/fonts/zain-mob-long500.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="preload" href="assets/fonts/Lifta-Black.otf" as="font" type="font/otf" crossorigin />
+
+  <!-- Google Fonts: Cairo (fallback) & Plus Jakarta Sans (numerals) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Config -->
+  <script src="config.js"></script>
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand" aria-label="منظّم موبايل">
+        <img src="assets/logo.png" alt="شعار منظّم" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">منظّم</span>
+          <span class="brand-sub">تطبيق الموبايل</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#roles">لمن التطبيق؟</a>
+        <a href="#features">المميزات</a>
+        <a href="#download">التحميل المباشر</a>
+        <a href="#install-guide">طريقة التثبيت</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://munazzem.tech/downloads/munazzem-staff-v1.0.0.apk" download="munazzem-staff-v1.0.0.apk" class="btn btn-primary btn-sm js-apk-link">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>تحميل التطبيق</span>
+        </a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="#roles">لمن التطبيق؟</a>
+        <a href="#features">المميزات</a>
+        <a href="#download">التحميل المباشر</a>
+        <a href="#install-guide">طريقة التثبيت</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+        <a href="https://munazzem.tech/downloads/munazzem-staff-v1.0.0.apk" download="munazzem-staff-v1.0.0.apk" class="btn btn-primary js-apk-link">
+          تحميل منظّم موبايل (APK v1.0.0)
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <!-- Hero Copy -->
+        <div class="hero-content">
+          <div class="version-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>الإصدار الرسمي <strong class="num js-version">v1.0.0</strong> — متاح الآن لأجهزة الأندرويد</span>
+          </div>
+
+          <h1 class="hero-title">
+            أدِر سنترك وطلابك من جيبك مع <span class="text-accent">منظّم موبايل</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            التطبيق الرسمي لإدارة السناتر التعليمية والمدرسين والمساعدين. سجّل الحضور بمسح الـ QR،
+            حصّل المصروفات، وتابع الامتحانات والمجموعات <strong>حتى بدون إنترنت</strong> مع مزامنة فورية لحظية مع لوحة التحكم.
+          </p>
+
+          <!-- Primary CTAs -->
+          <div class="hero-ctas">
+            <a
+              href="https://munazzem.tech/downloads/munazzem-staff-v1.0.0.apk"
+              download="munazzem-staff-v1.0.0.apk"
+              class="btn btn-download js-apk-link"
+              id="heroDownloadBtn"
+            >
+              <span class="btn-download-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.996-3.4566c.1126-.1951.0456-.4445-.1496-.5571-.1951-.1127-.4445-.0457-.5571.1495l-2.0238 3.5053c-1.5501-.7086-3.2842-1.1077-5.147-1.1077-1.8628 0-3.5969.3991-5.147 1.1077l-2.0238-3.5053c-.1126-.1952-.362-.2622-.5571-.1495-.1952.1126-.2622.362-.1496.5571l1.996 3.4566C4.469 10.5905 2.222 13.9103 2 17.8427h20c-.222-3.9324-2.469-7.2522-6.1185-8.5213" />
+                </svg>
+              </span>
+              <span class="btn-download-text">
+                <span class="btn-download-eyebrow">تحميل مباشر للأندرويد (APK)</span>
+                <span class="btn-download-title">حمّل منظّم موبايل <span class="num js-version">v1.0.0</span></span>
+              </span>
+            </a>
+
+            <a href="#download" class="btn btn-outline">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" />
+                <rect x="14" y="3" width="7" height="7" />
+                <rect x="3" y="14" width="7" height="7" />
+                <path d="M14 14h3v3h-3zM20 14v3h-3M14 20h6" />
+              </svg>
+              <span>مسح كود QR من الهاتف</span>
+            </a>
+          </div>
+
+          <!-- Device Hint (populated by JS) -->
+          <div class="device-banner" id="deviceBanner" hidden></div>
+
+          <!-- Quick Trust Highlights -->
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </span>
+              <span>يعمل بدون إنترنت (Offline-First)</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </span>
+              <span>مسح QR فائق السرعة</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </span>
+              <span>متوافق مع Android 8.0+</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phone Mockup Visual -->
+        <div class="hero-visual" aria-label="معاينة واجهة تطبيق منظّم موبايل">
+          <div class="phone-glow" aria-hidden="true"></div>
+          <div class="phone-device">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-screen">
+              <!-- App Top Header -->
+              <div class="app-header">
+                <div class="app-header-top">
+                  <div>
+                    <span class="app-greeting">أهلاً بك في منظّم</span>
+                    <strong class="app-center-name">لوحة إدارة السنتر</strong>
+                  </div>
+                  <span class="sync-pill">
+                    <span class="sync-dot"></span>
+                    متزامن
+                  </span>
+                </div>
+
+                <!-- KPI Row inside App -->
+                <div class="app-kpis">
+                  <div class="app-kpi">
+                    <span class="app-kpi-label">حضور اليوم</span>
+                    <strong class="app-kpi-val num">184</strong>
+                  </div>
+                  <div class="app-kpi">
+                    <span class="app-kpi-label">التحصيل</span>
+                    <strong class="app-kpi-val num">12,450 ج</strong>
+                  </div>
+                </div>
+              </div>
+
+              <!-- App Body -->
+              <div class="app-body">
+                <!-- Quick QR Scan Card -->
+                <div class="app-scan-card">
+                  <div class="app-scan-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+                      <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+                      <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+                      <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+                      <line x1="7" y1="12" x2="17" y2="12" />
+                    </svg>
+                  </div>
+                  <div class="app-scan-text">
+                    <strong>مسح كارت الطالب (QR)</strong>
+                    <span>تسجيل حضور وتحصيل فوري</span>
+                  </div>
+                  <span class="app-scan-arrow">←</span>
+                </div>
+
+                <!-- Quick Grid -->
+                <div class="app-quick-grid">
+                  <div class="app-quick-tile">
+                    <span class="tile-dot navy"></span>
+                    <span>الطلاب</span>
+                  </div>
+                  <div class="app-quick-tile">
+                    <span class="tile-dot emerald"></span>
+                    <span>المدفوعات</span>
+                  </div>
+                  <div class="app-quick-tile">
+                    <span class="tile-dot purple"></span>
+                    <span>الامتحانات</span>
+                  </div>
+                  <div class="app-quick-tile">
+                    <span class="tile-dot amber"></span>
+                    <span>المذكرات</span>
+                  </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="app-list-title">آخر عمليات الحضور</div>
+                <div class="app-list">
+                  <div class="app-list-item">
+                    <div class="avatar">أ م</div>
+                    <div class="item-info">
+                      <strong>أحمد محمود علي</strong>
+                      <span>الصف الثالث الثانوي • مجموعة السبت</span>
+                    </div>
+                    <span class="status-tag ok">حاضر</span>
+                  </div>
+                  <div class="app-list-item">
+                    <div class="avatar">س خ</div>
+                    <div class="item-info">
+                      <strong>سارة خالد حسن</strong>
+                      <span>الصف الثاني الثانوي • دفع شهري</span>
+                    </div>
+                    <span class="status-tag paid">مدفوع</span>
+                  </div>
+                  <div class="app-list-item">
+                    <div class="avatar">ي ط</div>
+                    <div class="item-info">
+                      <strong>يوسف طارق سعيد</strong>
+                      <span>الصف الأول الثانوي • محفوظ محلياً</span>
+                    </div>
+                    <span class="status-tag offline">أوفلاين</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Badge -->
+          <div class="floating-card floating-sync">
+            <span class="floating-icon emerald">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                <path d="M3 3v5h5" />
+                <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+                <path d="M16 16h5v5" />
+              </svg>
+            </span>
+            <div>
+              <strong>مزامنة ذكية تلقائية</strong>
+              <span>لا يتوقف العمل عند انقطاع النت</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roles Section -->
+    <section class="section section-muted" id="roles">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">مصمم لكل فريق العمل</span>
+          <h2 class="section-title">تطبيق واحد يخدم السنتر بالكامل</h2>
+          <p class="section-desc">صلاحيات مرنة وواجهات مخصصة تلقائياً حسب دور كل مستخدم بمجرد تسجيل الدخول بحسابه في منظّم.</p>
+        </div>
+
+        <div class="roles-grid">
+          <article class="role-card reveal">
+            <div class="role-icon navy">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 21h18" />
+                <path d="M5 21V7l8-4v18" />
+                <path d="M19 21V11l-6-4" />
+                <path d="M9 9v.01M9 12v.01M9 15v.01M9 18v.01" />
+              </svg>
+            </div>
+            <h3>مديرو السناتر والمشرفون</h3>
+            <p>إدارة المراحل، المجموعات، المدرسين، الباكيدجات، الحسابات المالية اليومية، وكشوف الحضور والتقارير الشاملة.</p>
+          </article>
+
+          <article class="role-card reveal">
+            <div class="role-icon emerald">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <h3>المدرسون</h3>
+            <p>متابعة طلابك، تسجيل الحصص والامتحانات والدرجات، إدارة المذكرات والرسائل، ومراجعة الإيرادات في أي وقت.</p>
+          </article>
+
+          <article class="role-card reveal">
+            <div class="role-icon purple">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3>المساعدون والاستقبال</h3>
+            <p>استقبال الطلاب بمسح الـ QR في ثانية، تحصيل الاشتراكات والحصص، تسليم المذكرات، والتواصل الفوري مع أولياء الأمور.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">قدرات التطبيق</span>
+          <h2 class="section-title">كل أدوات منظّم بين يديك بسرعة فائقة</h2>
+          <p class="section-desc">مبني بتقنية حديثة تمنحك استجابة فورية أثناء ذروة دخول الطلاب في السنتر.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 20h.01" />
+                <path d="M7 20v-4" />
+                <path d="M12 20v-8" />
+                <path d="M17 20V8" />
+                <path d="M22 4v16" />
+              </svg>
+            </div>
+            <h3>عمل كامل بدون إنترنت (Offline-First)</h3>
+            <p>قاعدة بيانات محلية داخل الهاتف تحفظ كل عمليات الحضور والمدفوعات وترفعها تلقائياً عبر مركز المزامنة فور عودة الاتصال.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+                <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+                <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+                <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+                <rect x="7" y="7" width="10" height="10" rx="1" />
+              </svg>
+            </div>
+            <h3>ماسح QR وباركود مدمج</h3>
+            <p>تسجيل حضور الطلاب بكاميرا الهاتف مباشرة مع عرض فوري لحالة الاشتراك، المتأخرات، وتنبيهات شؤون الطلاب.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="20" height="14" rx="2" />
+                <line x1="2" y1="10" x2="22" y2="10" />
+              </svg>
+            </div>
+            <h3>المدفوعات والباكيدجات والإيصالات</h3>
+            <p>تحصيل المصروفات بالحصص أو الشهريات أو الباكيدجات، إصدار ومشاركة الإيصالات، ومتابعة المديونيات لحظة بلحظة.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+              </svg>
+            </div>
+            <h3>الامتحانات والمذكرات</h3>
+            <p>رصد درجات الامتحانات بسرعة، إدارة حجز وتسليم المذكرات للطلاب، ومتابعة الحجوزات المعلقة بسهولة.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              </svg>
+            </div>
+            <h3>WhatsApp Cloud والرسائل الصوتية</h3>
+            <p>إرسال تقارير وإشعارات الحضور والدرجات لأولياء الأمور، مع إمكانية تسجيل رسائل صوتية مباشرة من التطبيق.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18" />
+                <path d="m19 9-5 5-4-4-3 3" />
+              </svg>
+            </div>
+            <h3>تقارير فورية وكروت ذكية</h3>
+            <p>تصفح تقارير الحضور والمالية اليومية والشهرية، وملف كل طالب الشامل والكارت الذكي في ثوانٍ معدودة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Download & QR Section -->
+    <section class="section download-section" id="download">
+      <div class="container">
+        <div class="download-card reveal">
+          <div class="download-info">
+            <span class="download-tag">التحميل الرسمي المباشر</span>
+            <h2>حمّل منظّم موبايل الآن</h2>
+            <p>
+              اضغط على زر التحميل المباشر لتنزيل ملف التثبيت الرسمي للأندرويد (<span class="num">APK</span>)،
+              أو امسح رمز الـ <span class="num">QR</span> بكاميرا هاتفك لبدء التنزيل فوراً.
+            </p>
+
+            <div class="download-meta">
+              <div class="meta-box">
+                <span>الإصدار</span>
+                <strong class="num js-version">v1.0.0</strong>
+              </div>
+              <div class="meta-box">
+                <span>النظام المدعوم</span>
+                <strong class="num js-android">Android 8.0+</strong>
+              </div>
+              <div class="meta-box">
+                <span>معرّف الحزمة</span>
+                <strong class="num js-package">tech.munazzem.staff</strong>
+              </div>
+            </div>
+
+            <div class="download-actions">
+              <a
+                href="https://munazzem.tech/downloads/munazzem-staff-v1.0.0.apk"
+                download="munazzem-staff-v1.0.0.apk"
+                class="btn btn-white js-apk-link"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <span>تحميل APK مباشر (<span class="num js-version">v1.0.0</span>)</span>
+              </a>
+
+              <button type="button" class="btn btn-glass" id="copyLinkBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+                <span>نسخ رابط التحميل</span>
+              </button>
+            </div>
+
+            <div class="direct-url-box">
+              <span class="url-label">الرابط المباشر:</span>
+              <code class="num js-url-text">https://munazzem.tech/downloads/munazzem-staff-v1.0.0.apk</code>
+            </div>
+          </div>
+
+          <div class="download-qr">
+            <div class="qr-frame">
+              <img src="assets/apk-qr.svg" alt="رمز QR لتحميل تطبيق منظّم موبايل" width="200" height="200" />
+            </div>
+            <p class="qr-caption">امسح الكود بكاميرا هاتفك الأندرويد للتحميل المباشر</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Android Installation Guide -->
+    <section class="section section-muted" id="install-guide">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">دليل سريع</span>
+          <h2 class="section-title">خطوات تثبيت التطبيق على الأندرويد</h2>
+          <p class="section-desc">أربع خطوات بسيطة وتكون جاهزاً للعمل خلال أقل من دقيقة.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <span class="step-num num">01</span>
+            <h3>حمّل ملف APK</h3>
+            <p>اضغط على زر التحميل المباشر لتنزيل ملف <span class="num">munazzem-staff-v1.0.0.apk</span> على هاتفك.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <span class="step-num num">02</span>
+            <h3>افتح الملف من التنزيلات</h3>
+            <p>اضغط على إشعار اكتمال التحميل أو افتح الملف من مجلد التنزيلات (Downloads) في هاتفك.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <span class="step-num num">03</span>
+            <h3>اسمح بالتثبيت</h3>
+            <p>إذا طلب الهاتف الإذن، فعّل خيار <strong>"السماح بالتثبيت من هذا المصدر"</strong> ثم اضغط تثبيت (Install).</p>
+          </div>
+
+          <div class="step-card reveal">
+            <span class="step-num num">04</span>
+            <h3>سجّل الدخول وابدأ المزامنة</h3>
+            <p>افتح تطبيق <strong>منظّم</strong>، سجّل الدخول بنفس حسابك في المنصة، وستتم المزامنة الأولية تلقائياً.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-eyebrow">أسئلة شائعة</span>
+          <h2 class="section-title">إجابات سريعة قبل التحميل</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>هل أحتاج لحساب جديد لاستخدام تطبيق منظّم موبايل؟</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>لا، يمكنك تسجيل الدخول مباشرة بنفس البريد الإلكتروني أو رقم الهاتف وكلمة المرور الخاصة بحسابك على منصة منظّم (سواء كنت مدير سنتر، مشرف، مدرس، أو مساعد).</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>هل التطبيق يعمل فعلاً عند انقطاع الإنترنت في السنتر؟</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>نعم! التطبيق مصمم بنظام Offline-First مع قاعدة بيانات محلية على هاتفك. يمكنك تسجيل حضور الطلاب ومسح الـ QR وتحصيل المدفوعات بدون إنترنت، وسيتم رفعها ومزامنتها تلقائياً فور عودة الاتصال.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>لماذا يظهر تنبيه "تثبيت من مصادر غير معروفة" عند تثبيت APK؟</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>هذا تنبيه قياسي من نظام أندرويد عند تثبيت أي تطبيق من رابط مباشر خارج متجر Google Play. الملف مستضاف على سيرفر منظّم الرسمي (<span class="num">munazzem.tech</span>) وآمن وموقّع بالكامل.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>كيف تصلني تحديثات التطبيق مستقبلاً؟</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>يدعم التطبيق التحديثات الفورية داخل التطبيق للتحسينات السريعة، وعند صدور إصدار رئيسي جديد ستجد أحدث رابط APK متاحاً دائماً هنا في هذه الصفحة.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-head">
+          <img src="assets/logo.png" alt="شعار منظّم" class="footer-logo" />
+          <strong>منظّم موبايل</strong>
+        </div>
+        <p>المنصة الأذكى لإدارة السناتر التعليمية والمدرسين — الآن على هاتفك.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#features">المميزات</a>
+        <a href="#download">تحميل APK</a>
+        <a href="#install-guide">طريقة التثبيت</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span class="num" id="currentYear">2026</span> منظّم (Monazem). جميع الحقوق محفوظة.</span>
+      <span class="num">munazzem.tech</span>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
